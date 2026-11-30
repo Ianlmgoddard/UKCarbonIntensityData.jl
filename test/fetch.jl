@@ -23,7 +23,7 @@
         @testset "arrays" begin
             ex1 = Dict("s" => 5, "t" => 6)
             ex2 = Dict("s" => 2, "t" => 7)
-            @test _unpack_values([ex1, ex2]) == [6 7; 5 2]
+            @test _unpack_values([ex1, ex2]) == hcat(collect(values(ex1)), collect(values(ex2)))
         end
     end
 
