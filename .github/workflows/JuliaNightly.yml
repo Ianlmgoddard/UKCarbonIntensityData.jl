@@ -1,8 +1,8 @@
 name: JuliaNightly
 # Nightly Scheduled Julia Nightly Run
 on:
-  schedule:
-    - cron: '0 2 1 * *'  # Once a month
+  # schedule:
+  #  - cron: '0 2 1 * *'  # Once a month
 jobs:
   test:
     name: Julia Nightly - Ubuntu - x64

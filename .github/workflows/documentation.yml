@@ -1,7 +1,8 @@
 name: DeployDocs
 on:
-  schedule:
-    - cron: '0 16 * * *'  # Daily at 12
+  # schedule:
+  #  - cron: '0 16 * * *'
+  workflow_dispatch:
 jobs:
   docs:
       name: Documentation
